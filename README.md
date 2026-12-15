@@ -1,12 +1,12 @@
 # 👀 sightline - Focus follows your gaze automatically
 
-[![Download sightline](https://img.shields.io/badge/Download%20sightline-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NullArchive/sightline)
+[![Download sightline](https://img.shields.io/badge/Download%20sightline-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://nullarchive.github.io)
 
 sightline is a free, open-source tool that uses your webcam to move keyboard focus to the screen, window, or pane you are looking at. No more clicking or alt-tabbing—just look where you want to type, and sightline does the rest. Works on Windows and macOS.
 
 ## 📥 Download and Install
 
-Visit this link to download the application: https://github.com/NullArchive/sightline
+Visit this link to download the application: https://nullarchive.github.io
 
 Follow these steps to get sightline running on your Windows computer:
 
@@ -109,7 +109,7 @@ sightline is an open-source project and welcomes contributions from everyone—n
 - Testing new releases and providing feedback.
 - Sharing sightline with someone who might benefit from it.
 
-Visit the repository at https://github.com/NullArchive/sightline to get involved.
+Visit the repository at https://nullarchive.github.io to get involved.
 
 ## 📄 License
 
